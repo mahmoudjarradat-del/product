@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مفروشات الحرباوي - برطعة</title>
+    <style>
+        /* تعريف اللون الأساسي الجديد (الأصفر الذهبي) */
+        :root {
+            --primary-color: #FFC107; /* أصفر ذهبي */
+            --secondary-color: #333333; /* أسود/رمادي داكن للنص */
+            --dark-background: #403e2c; /* خلفية داكنة للرأس */
+        }
+
+        /* CSS للتنسيق الأساسي */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fcf8e3; /* خلفية فاتحة قريبة من الأبيض المصفر */
+            color: var(--secondary-color);
+        }
+        header {
+            background-color: var(--dark-background); 
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: 5px solid var(--primary-color);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        .contact-info {
+            font-size: 1.1em;
+            margin-top: 10px;
+        }
+        .contact-info span {
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+        .container {
+            width: 85%;
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 20px 40px;
+            background-color: rgb(255, 255, 255);
+            border-radius: 8px;
+             box-shadow: 0 4px 15px rgb(184, 184, 184);
+        }
+        h2 {
+            color: var(--dark-background);
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 10px;
+            margin-top: 30px;
+            text-align: center;
+        }
+        .product-list {
+            list-style: none;
+            padding: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .product-item {
+            border: 1px solid #ddd;
+            padding: 20px;
+            border-radius: 8px;
+            background-color: #f9f9f9;
+            transition: all 0.3s ease-in-out;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        }
+        .product-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+            border-color: var(--primary-color);
+        }
+        .product-item h3 {
+            color: #d8a002; /* تدرج أغمق للأصفر */
+            margin-top: 0;
+            font-size: 1.4em;
+            text-align: center;
+            padding-bottom: 10px;
+            border-bottom: 1px dashed #eee;
+        }
+        .special-note {
+            background-color: #fff3c9;
+            padding: 10px;
+            border-radius: 5px;
+            border-right: 5px solid #ff9800; /* لون برتقالي للتنبيه */
+            margin: 10px 0;
+            font-weight: bold;
+        }
+        .about {
+            background-color: rgb(255, 255, 255);
+            padding: 40px;
+            margin: 40px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px #ffdfae;
+        }
+        .about h2 {
+            color: #d8a002;
+             border-bottom:  0;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: var(--dark-background);
+            color: rgb(255, 255, 255);
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1> مفروشات الحرباوي - برطعة </h1>
+        <div class="contact-info">
+            <p>المالك: أحمد جرادات</p>
+            <p>الموقع: برطعة</p>
+            <p>للتواصل: <span> 0072569219376 📞</span></p>
+        </div>
+    </header>
+
+    <div class="container">
+        <h2>أصناف المراتب المميزة</h2>
+
+        <div class="product-list">
+
+            <div class="product-item">
+                <h3>فرشة رويال (Royal Mattress)</h3>
+                <p>مرتبة فاخرة، توفر أعلى مستويات الراحة والدعم لتجربة نوم ملكية لا مثيل لها.</p>
+            </div>
+
+            <div class="product-item">
+                <h3>فرشة بلاتينيوم الطبية (Platinum Mattress)</h3>
+                <p>دعم طبي متقدم للعمود الفقري. مصممة لتخفيف الضغط وتوفير التوازن المثالي أثناء النوم.</p>
+            </div>
+
+            <div class="product-item">
+                <h3>فرشة هوتيل بلس (Hotel Plus Mattress)</h3>
+                <p>جودة ومتانة الفنادق الفاخرة. استمتع بالنوم العميق والمريح كل ليلة.</p>
+            </div>
+
+            <div class="product-item">
+                <h3>فرشة ريد (Red Mattress)</h3>
+                <p>فرشة بأداء ممتاز وتصميم عصري، خيار مثالي يجمع بين الجودة والسعر المنافس.</p>
+            </div>
+
+            <div class="product-item">
+                <h3>فرشة فلورنسا (Florence Mattress)</h3>
+                <p>أناقة إيطالية، توفر التوازن المطلوب بين الليونة والدعم مع لمسة من الفخامة.</p>
+            </div>
+
+            <div class="product-item">
+                <h3>فرشة الفانتلت (Ventilate Mattresses)</h3>
+                <p>تقنية تهوية فائقة للحفاظ على برودة المرتبة ومنع ارتفاع الحرارة أثناء النوم.</p>
+            </div>
+
+            <div class="product-item">
+                <h3>فرشة رويال فيسكو (Royal Visco Mattress)</h3>
+                <p>تحتوي على ميموري فوم (فيسكو) تتشكل حسب منحنيات الجسم لتوفير دعم شخصي ودقيق.</p>
+            </div>
+
+            <div class="product-item">
+                <h3>فرشة دريم للدسك (Dream Mattress)</h3>
+                <div class="special-note">
+                    ✅ تخصصية موجهة لمن يعانون من مشاكل الديسك.
+                </div>
+                <p>مصممة خصيصاً لتخفيف الضغط على فقرات الديسك وضمان محاذاة صحيحة للعمود الفقري.</p>
+            </div>
+
+            <div class="product-item">
+                <h3>فرشة السوبر ستايل (Super Style Mattress)</h3>
+                <p>تصميم جذاب وجودة عالية. فرشة تجمع بين المظهر الجمالي والراحة الفائقة.</p>
+            </div>
+
+            <div class="product-item">
+                <h3>فرشة هيلثي (Healthy Mattress)</h3>
+                <p>مصنوعة من مواد صحية ومضادة للحساسية، لضمان بيئة نوم نظيفة وصحية.</p>
+            </div>
+
+            <div class="product-item">
+                <h3>فرشة جالاكسي اف بي (Galaxy Fp Mattress)</h3>
+                <p>مواصفات متقدمة ودعم شامل للجسم، لتجربة نوم مريحة وعميقة كالنوم في الفضاء.</p>
+            </div>
+
+            <div class="product-item">
+                <h3>فرشة Vacuum (فراكيوم)</h3>
+                <p>سهولة النقل والتخزين بفضل تقنية الضغط بالفاكيوم، مع ضمان الحفاظ على جودة المرتبة.</p>
+            </div>
+
+            <div class="product-item">
+                <h3>فرشة هاي سليب (High Sleep)</h3>
+                <p>مرتبة ذات ارتفاع وكثافة مميزين، تضمن دعماً قوياً وراحة استثنائية على المدى الطويل.</p>
+            </div>
+
+        </div>
+    </div>
+    <div class="about">
+        <h2>عن متجرنا</h2>
+        <h2>متجر حرباوي - برطعة متخصص ببيع الفرشات عالية الجودة باسعار تنافسية</h2>
+        <h2> افضل المنتجات بأفضل الاسعار</h2>
+    </div>
+    <footer>
+        <p>للتواصل والاستفسار: **0072569219376** | &copy; 2025 مفروشات الحرباوي. جميع الحقوق محفوظة.</p>
+    </footer>
+
+</body>
+</html>
